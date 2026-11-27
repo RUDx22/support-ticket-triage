@@ -1,0 +1,20 @@
+id,received_at,customer,subject,review_reason,suggested_category,suggested_priority,category_confidence,priority_confidence,rationale
+T-0037,2026-11-16 12:35,Julia Costa,मेरे कार्ड से पैसे कट रहे हैं,low_category_confidence(0.70),Billing,Urgent,0.70,0.95,The user reports unauthorized recurring charges on their card and requests an immediate account block due to suspected fraud.
+T-0048,2026-11-16 14:05,Priya Nair,Legal notice,low_category_confidence(0.65),Other,High,0.65,0.85,This is an escalated customer complaint containing a 48-hour legal action threat.
+T-0082,2026-11-16 17:58,Arjun Rao,App crashes on start,low_category_confidence(0.70); low_priority_confidence(0.75),Technical,High,0.70,0.75,"Spans both app crash troubleshooting and an urgent shipping address modification, with app failure being primary."
+T-0133,2026-11-16 23:47,Liam Chen,Formal complaint,low_category_confidence(0.70),Other,High,0.70,0.80,This is an escalated customer complaint containing legal threats and a time-sensitive ultimatum.
+T-0165,2026-11-17 03:59,Hannah Schmidt,App crashes on start,low_category_confidence(0.70),Technical,High,0.70,0.85,"The app crashes on startup preventing usage, and the ticket also mentions an unexpected billing charge."
+T-0193,2026-11-17 07:13,Arjun Rao,Cannot use the app at all,low_category_confidence(0.65),Technical,High,0.65,0.85,The customer reports app crashes blocking device control along with account access problems.
+T-0300,2026-11-17 20:23,Leila Farouk,Formal complaint,low_category_confidence(0.65),Other,High,0.65,0.90,"A formal legal escalation with a strict 48-hour deadline requires high priority triage, though the specific subject matter is unstated."
+T-0046,2026-11-16 13:57,Olivia Turner,Discount missing,low_category_confidence(0.70),Billing,Medium,0.70,0.85,"The ticket primarily concerns a missing promotional discount, with a secondary routine account inquiry."
+T-0071,2026-11-16 16:52,Julia Costa,Promo code not applied,low_category_confidence(0.70),Billing,Medium,0.70,0.85,"Primary issue is a promo code discount missing at checkout, though a secondary shipping question is present."
+T-0143,2026-11-17 01:02,Yusuf Demir,Invoice for my records,low_category_confidence(0.70),Billing,Medium,0.70,0.85,"The primary request is a routine invoice copy for an expense report, alongside a secondary shipping inquiry."
+T-0049,2026-11-16 14:08,Tom Becker,Question about a feature,low_category_confidence(0.70),Technical,Low,0.70,0.90,The user is asking a general how-to setup question regarding automation features.
+T-0072,2026-11-16 16:53,Leila Farouk,Delivery question,high_risk_keyword_conflict,Shipping,Low,0.95,0.90,General inquiry regarding Saturday shipping options.
+T-0083,2026-11-16 18:05,Rahul Verma,Question about a feature,low_category_confidence(0.70),Technical,Low,0.70,0.90,General query regarding app setup and feature configuration.
+T-0116,2026-11-16 22:06,Omar Haddad,How do I set up a routine?,low_category_confidence(0.72),Technical,Low,0.72,0.90,General setup question regarding how to configure sunset light automation.
+T-0228,2026-11-17 10:48,Rahul Verma,Re: Re: Fwd:,low_category_confidence(0.55); low_priority_confidence(0.60),Other,Low,0.55,0.60,The email contains no context or actionable information.
+T-0245,2026-11-17 12:50,Ethan Brooks,Suggestion for the app,high_risk_keyword_conflict,Other,Low,0.95,0.95,The customer is offering a feature request for home screen widgets.
+T-0284,2026-11-17 17:44,Isha Kapoor,WHY IS THIS SO HARD,low_category_confidence(0.70),Technical,Low,0.70,0.85,"Customer is asking how to rename a room in the app, which is a general usage and setup question."
+T-0007,2026-11-16 08:28,Mei Tanaka,help,insufficient_text,,,,,
+T-0093,2026-11-16 19:18,Tom Becker,(no subject),missing_body,,,,,

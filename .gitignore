@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE (PyCharm / VS Code)
+.idea/
+.vscode/
+
+# Temporary local script
+inspect_data.py
